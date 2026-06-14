@@ -1,0 +1,17 @@
+{
+	"name": "uem",
+	"version": "1.0.0",
+	"private": true,
+	"scripts": {
+		"dev:server": "pnpm -r --filter @uem/server run dev",
+		"dev:web": "pnpm -r --filter @uem/web run dev",
+		"build": "pnpm -r --filter ./packages/* run build"
+	},
+	"engines": {
+		"node": ">=24.16.0",
+		"pnpm": ">=11.6.0"
+	},
+	"dependencies": {
+		"typescript": "catalog:"
+	}
+}
